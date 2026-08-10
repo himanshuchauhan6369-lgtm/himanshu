@@ -1,0 +1,129 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box
+}
+
+main{
+    background-color: loo();
+}
+.container{
+    background-color: aqua;
+    border: 23px;
+    border-radius: 2px;
+    padding: 23px;
+    width: 100vh;
+    height: 100vh;
+    position: relative;
+    overflow: hidden;
+    padding: 0;
+    overflow: hidden;
+    position: relative;
+}
+.box1{
+    width: 250px;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    color: rgb(27, 90, 14);
+    font-size: 30px;
+    font-weight: bold;
+    text-align: center;
+    margin-bottom: 14px;
+    height: 40px;
+    border: 2px solid black;
+    border-radius: 10px;
+    margin: 10px auto;
+    opacity: 0;
+    animation: slideIn 2s ease-out forwards;
+    animation-delay: 1s;
+
+}
+.box{
+    width: 300px;
+    height: 300px;
+    background-color: rgba(0, 0, 0, 0);
+    border: 2px solid rgb(61, 23, 23);
+    border-radius: 23px;
+    position: absolute;
+    top: 40%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+}
+ .container img {
+    width: 100vh;
+    height: 100vh;
+    position: relative;
+    overflow: hidden;
+    padding: 0;
+    border: none;
+
+}
+input{
+    height: 23px;
+    border: 2px;
+    margin: 10px;
+    border-radius: 10px;
+    color: rgb(235, 243, 243);
+    background-color: black;
+    padding: 18px;
+     opacity: 0;
+    animation: slideIn 2s ease-out forwards;
+    animation-delay: 2s;
+}
+label{
+    position: absolute;
+    left: 12px;
+    top: 12px;
+    color: gray;
+    pointer-events: none;
+    transition: 0.3s;
+    background-color: green;
+    padding: 0.5px;
+
+}
+.placeholder{
+    color: aqua;
+}
+/* main button{
+    height: 23px;
+    border: 2px solid rgb(50, 50, 100);
+    border-radius: 5px;
+    border-color: aqua;
+    color: rgb(27, 44, 49);
+    cursor: pointer;
+} */
+div button{
+    display: block;
+    color: rgba(8, 173, 165, 0.781);
+    margin: 1px auto 0 auto;
+    text-align: center;
+    box-shadow: inset blue;
+    border: 2px solid black;
+    border-radius: 7px;
+    cursor: pointer;
+    height: 33px;
+    width: 250px;
+    background-color: #0b0d11;
+     opacity: 0;
+    animation: slideIn 1s ease-out forwards;
+    animation-delay: 3s;
+    
+}
+.title-on-image{
+    position:absolute;
+    top:30px;
+    left:20%;
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    font-size: 35px;
+    opacity: 0;
+    animation: slideIn 2s ease-out forwards;
+}
+@keyframes slideIn{
+    from{
+        opacity: 0;
+        transform: translateY(25px);
+    }
+    to{
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
